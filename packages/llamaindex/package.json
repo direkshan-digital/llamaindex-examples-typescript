@@ -30,7 +30,7 @@
     "@types/node": "^22.9.0",
     "ajv": "^8.17.1",
     "gpt-tokenizer": "^2.6.2",
-    "lodash": "^4.17.21",
+    "lodash": "^4.17.23",
     "magic-bytes.js": "^1.10.0"
   },
   "devDependencies": {
